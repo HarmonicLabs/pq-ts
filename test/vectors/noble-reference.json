@@ -1,0 +1,40 @@
+{
+  "source": "noble-post-quantum 0.8.0 reference (MIT), generated 2026-12-27",
+  "message": "68656164657220626f6479",
+  "mlDsa": {
+    "ml_dsa44": {
+      "seed": "0707070707070707070707070707070707070707070707070707070707070707",
+      "seedSize": 32,
+      "pkLen": 1312,
+      "sigLen": 2420,
+      "pkSha256": "86c769d3b468de487eb9a09f242f7fa0b997a07ef4ded49627e7bf9539f28b62",
+      "sigSha256": "76970f82a2249472aa43ec23a64ffe988675856f237146f41699bdd9938a9585"
+    },
+    "ml_dsa65": {
+      "seed": "0707070707070707070707070707070707070707070707070707070707070707",
+      "seedSize": 32,
+      "pkLen": 1952,
+      "sigLen": 3309,
+      "pkSha256": "d3a1e51ecf491b79ca7691bd269271f8d8e8d94313a6abcc6c8ae8bc34b5f9aa",
+      "sigSha256": "2e24ed13cd4d2d93d9d8da1176f647a3930480102fea0dbdf4a659961d753c73"
+    },
+    "ml_dsa87": {
+      "seed": "0707070707070707070707070707070707070707070707070707070707070707",
+      "seedSize": 32,
+      "pkLen": 2592,
+      "sigLen": 4627,
+      "pkSha256": "9e1e860361994891b3165e611dc5aefcdd37dfbf5f247943daaeb57141fe7b6e",
+      "sigSha256": "3ec9d5334f7a8fc1166b4653595154422724827d20514a95fdf67c4d068f687b"
+    }
+  },
+  "slhDsa": {
+    "slh_dsa_sha2_128s": {
+      "seed": "070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707",
+      "seedSize": 48,
+      "pkLen": 32,
+      "sigLen": 7856,
+      "pkSha256": "cc2cfdd90b0f30aa40b56e35ca6fe9d2ccdd4f2e8cc4a939d46fe6d7ba01dd71",
+      "sigSha256": "9bfc03179582944cf3e6cac100271f51f667515c2976f261ee1fa9838ea5b5e5"
+    }
+  }
+}
